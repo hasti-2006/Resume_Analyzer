@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "ATS Resume Analyzer",
+  "version": "1.0.0",
+  "description": "Analyze your resume against job descriptions using AI",
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  },
+    "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": ["http://127.0.0.1:5000/*"]
+}
+
+ 
